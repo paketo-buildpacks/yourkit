@@ -35,38 +35,6 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:bd51af153b6791e47db05e43ff4e38cc4cf5fc30bfb8577e99cd16fce2761af1"
-    cpe = "cpe:2.3:a:yourkit:java_profiler:2026.9.149:*:*:*:*:*:*:*"
-    id = "yourkit-java"
-    name = "YourKit Java Agent"
-    os = "linux"
-    purl = "pkg:generic/yourkit-java-profiler@2026.9.149?arch=amd64"
-    sha256 = "bd51af153b6791e47db05e43ff4e38cc4cf5fc30bfb8577e99cd16fce2761af1"
-    stacks = ["*"]
-    uri = "https://download.yourkit.com/yjp/2026.9.149/YourKit-Java-Profiler-2026.9.149-x64.zip"
-    version = "2026.9.149"
-
-    [[metadata.dependencies.licenses]]
-      uri = "https://www.yourkit.com/purchase/eula.pdf"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:34646b835f326e267a3b1618bf2d1ff91f332e09fcac54a7573c7927ba18cdb0"
-    cpe = "cpe:2.3:a:yourkit:java_profiler:2026.9.149:*:*:*:*:*:*:*"
-    id = "yourkit-java"
-    name = "YourKit Java Agent"
-    os = "linux"
-    purl = "pkg:generic/yourkit-java-profiler@2026.9.149?arch=arm64"
-    sha256 = "34646b835f326e267a3b1618bf2d1ff91f332e09fcac54a7573c7927ba18cdb0"
-    stacks = ["*"]
-    uri = "https://download.yourkit.com/yjp/2026.9.149/YourKit-Java-Profiler-2026.9.149-arm64.zip"
-    version = "2026.9.149"
-
-    [[metadata.dependencies.licenses]]
-      uri = "https://www.yourkit.com/purchase/eula.pdf"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
     checksum = "sha256:f7ef2ab8856fadcf72ce90e9c615405f9d94b8f10ba3ca2e4043b4871410746c"
     cpe = "cpe:2.3:a:yourkit:java_profiler:2026.9.157:*:*:*:*:*:*:*"
     id = "yourkit-java"
@@ -93,6 +61,38 @@ api = "0.7"
     stacks = ["*"]
     uri = "https://download.yourkit.com/yjp/2026.9.157/YourKit-Java-Profiler-2026.9.157-arm64.zip"
     version = "2026.9.157"
+
+    [[metadata.dependencies.licenses]]
+      uri = "https://www.yourkit.com/purchase/eula.pdf"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:b3df211a391827cee59d22f7c6c9bb48b3c9cf05eedc6647567d506997d6858d"
+    cpe = "cpe:2.3:a:yourkit:java_profiler:2026.9.167:*:*:*:*:*:*:*"
+    id = "yourkit-java"
+    name = "YourKit Java Agent"
+    os = "linux"
+    purl = "pkg:generic/yourkit-java-profiler@2026.9.167?arch=amd64"
+    sha256 = "b3df211a391827cee59d22f7c6c9bb48b3c9cf05eedc6647567d506997d6858d"
+    stacks = ["*"]
+    uri = "https://download.yourkit.com/yjp/2026.9.167/YourKit-Java-Profiler-2026.9.167-x64.zip"
+    version = "2026.9.167"
+
+    [[metadata.dependencies.licenses]]
+      uri = "https://www.yourkit.com/purchase/eula.pdf"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:cb601c9db420cd6455cd363e79d17e932a5bd2ac2df01efc39164f96846d1ef7"
+    cpe = "cpe:2.3:a:yourkit:java_profiler:2026.9.167:*:*:*:*:*:*:*"
+    id = "yourkit-java"
+    name = "YourKit Java Agent"
+    os = "linux"
+    purl = "pkg:generic/yourkit-java-profiler@2026.9.167?arch=arm64"
+    sha256 = "cb601c9db420cd6455cd363e79d17e932a5bd2ac2df01efc39164f96846d1ef7"
+    stacks = ["*"]
+    uri = "https://download.yourkit.com/yjp/2026.9.167/YourKit-Java-Profiler-2026.9.167-arm64.zip"
+    version = "2026.9.167"
 
     [[metadata.dependencies.licenses]]
       uri = "https://www.yourkit.com/purchase/eula.pdf"
